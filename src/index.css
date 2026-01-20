@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+
+
+html.dark {
+  background-color: #0f0f0f;
+  color: white;
+}
+
+
+
+
+
+
+html.dark {
+  background-color: #0f0f0f; 
+  color: white;
+}
+
+
+html.light {
+  background-color: white;
+  color: black;
+}
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+/* src/index.css */
+
+@keyframes rainbow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 1000% 50%; }
+}
+
+.rainbow-border {
+  background: linear-gradient(90deg,
+    #ff0000, #ff8000, #ffff00,
+    #80ff00, #00ff00, #00ff80,
+    #00ffff, #0080ff, #0000ff,
+    #8000ff, #ff00ff, #ff0080,
+    #ff0000);
+  background-size: 1200% 100%;
+  animation: rainbow 2s linear infinite;
+}
+
+
+.hover-glow {
+  transition: all 0.3s ease;
+}
+.hover-glow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
